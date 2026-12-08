@@ -4,20 +4,22 @@ body {
     color:white;
 }
 .container {
+    width: 100%;
     h3 {
         color : white;
     }
     .collections {
+        width: 100%;
         display: flex;
         gap:5px;
+        flex-wrap: wrap;
     }
 }
 img {
-    width: 100px;
     border-radius: 10px;
     border : 2px solid white;
     flex: 1 1 10rem;
-    max-width: 30rem;
+    max-width: 12rem;
     &:hover {
         border: 2px solid blue;
     }
