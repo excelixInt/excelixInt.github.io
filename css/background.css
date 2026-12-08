@@ -1,0 +1,7 @@
+body {
+    background-color: black;
+    background-position: right;
+    background-attachment: fixed;
+    background-size: cover;
+    overflow-x: hidden;
+}

@@ -1,13 +1,5 @@
 @import url(reset.css);
 
-body {
-  background-image: url(/res/img/ui/bg.png);
-  background-position: right;
-  background-attachment: fixed;
-  background-size: cover;
-    overflow-x: hidden;
-}
-
 /* contents */
 .container {
   color:white;
