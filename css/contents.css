@@ -6,7 +6,7 @@
     width: 15rem;
     height: 15rem;
     border-radius: 50%;
-    border:1px solid rgba(255, 255, 255, 0.828)
+    border:1px solid #0000ff
   }
   .hero-text {
     font-size: 3rem;
@@ -59,7 +59,7 @@
     img {
       flex: 1 1 10rem;
       width: 10rem;
-      height: 20rem;
+      height: 10rem;
       object-fit: cover;
       border-radius: 10px;
     }
