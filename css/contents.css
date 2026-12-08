@@ -19,6 +19,7 @@
   }
 }
 
+/* INTRO */
 .introduction {
   background: rgba(0, 0, 73, 0.227);
   padding: 1rem;
@@ -27,6 +28,7 @@
   }
 }
 
+/* HOBBY */
 .my-hobby {
   background: rgba(0, 25, 79, 0.203);
   padding: 1rem;
@@ -42,6 +44,7 @@
   }
 }
 
+/* GALLERY */
 .gallery {
   background: rgba(0, 14, 53, 0.194);
   padding: 1rem;
@@ -56,8 +59,9 @@
     img {
       flex: 1 1 10rem;
       width: 10rem;
-      height: 10rem;
+      height: 20rem;
       object-fit: cover;
+      border-radius: 10px;
     }
     
   }
@@ -69,6 +73,7 @@
     }
 }
 
+/* CARD */
 .card {
   .title-card {
     text-align: center;
@@ -76,6 +81,7 @@
   }
   img {
     height: auto;
+    border-radius: 10px;
   }
   flex: 1 1 10rem;
   max-width: 30rem;
@@ -84,13 +90,7 @@
   border-radius: 10px;
 }
 
-
-
-
-
-
-
-
+/* BADGES */
 .badges {
   display: flex;
   flex-direction: column;
