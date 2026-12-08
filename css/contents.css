@@ -27,14 +27,15 @@
   }
 }
 
-.my-stuff {
+.my-hobby {
   background: rgba(0, 25, 79, 0.203);
   padding: 1rem;
   span {
     color:rgb(90, 90, 254)
   }
-  .stuff-collections {
+  .hobby-collections {
     display: flex;
+    gap:5px;
     flex-wrap: wrap;
     justify-content: center;
     background: rgba(255, 255, 255, 0.046);
