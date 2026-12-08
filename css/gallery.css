@@ -1,0 +1,23 @@
+@import url(reset.css);
+body {
+    background-color: black;
+}
+.container {
+    h3 {
+        color : white;
+    }
+    .collections {
+        display: flex;
+        gap:5px;
+    }
+}
+img {
+    width: 100px;
+    border-radius: 10px;
+    border : 2px solid white;
+    flex: 1 1 10rem;
+    max-width: 30rem;
+    &:hover {
+        border: 2px solid blue;
+    }
+}
