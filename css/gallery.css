@@ -3,24 +3,72 @@ body {
     background-color: black;
     color:white;
 }
+
+.main-container {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap:10px
+}
+.oc , .fanart , .dump {
+    padding: 10px;
+    border-radius: 5px;
+}
+.oc {
+    background-color: rgba(255, 0, 0, 0.13);
+}
+.fanart {
+    background-color: rgba(201, 0, 201, 0.134);
+}
+.dump {
+    background-color: rgba(0, 0, 255, 0.114);
+}
+.img-box {
+    border-radius: 10px;
+    padding: 3px;
+    border : 2px solid white;
+    transition: 0.3s ease-in-out;
+    background-color: rgba(255, 255, 255, 0.117);
+    .img-name {
+        padding: 3px;
+        text-align: center;
+    }
+    &:hover {
+        transform: scale(1.03);
+        border : 2px solid blue;
+    }
+}
+
 .container {
     width: 100%;
     h3 {
         color : white;
+        padding-top: 10px;
+        padding-bottom: 3px;
     }
     .collections {
         width: 100%;
         display: flex;
         gap:5px;
         flex-wrap: wrap;
+        img {
+            border-radius: 7px;
+            flex: 1 1 10rem;
+            max-height: 15rem;
+            max-width: 12rem;
+            object-fit: cover;
+        }
     }
-}
-img {
-    border-radius: 10px;
-    border : 2px solid white;
-    flex: 1 1 10rem;
-    max-width: 12rem;
-    &:hover {
-        border: 2px solid blue;
+    .collections-flex {
+        width: 100%;
+        display: flex;
+        gap:5px;
+        flex-wrap: wrap;
+        img {
+            border-radius: 7px;
+            flex: 1 1 10rem;
+            max-height: 15rem;
+            object-fit: cover;
+        }
     }
 }
