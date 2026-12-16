@@ -51,17 +51,14 @@
   span {
     color:rgb(90, 90, 254)
   }
-  .preview {
+  a {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
-    gap:2rem;
+    border: 1px solid white;
     img {
-      flex: 1 1 10rem;
       width: 10rem;
       height: 10rem;
       object-fit: cover;
-      border-radius: 10px;
     }
     
   }
@@ -81,13 +78,11 @@
   }
   img {
     height: auto;
-    border-radius: 10px;
   }
   flex: 1 1 10rem;
   max-width: 30rem;
-  padding: 1rem;
+  padding: 10px;
   border:1px solid white;
-  border-radius: 10px;
 }
 
 /* BADGES */
