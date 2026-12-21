@@ -62,7 +62,7 @@
                     </div>
                 </div>
             </div>
-            <div class="section">
+            <div class="section hello-section">
                 <a href="" class="hello">Here I am.</a>
             </div>
             <!-- 
@@ -96,3 +96,16 @@
     </div>
 </body>
 </html>
+<script>
+    const elements = document.getElementsByClassName("hello-section");
+    const intensity = 0.5;
+    function animate() {
+        for (const element of elements) {
+            const x = (Math.random() - 0.5) * intensity;
+            const y = (Math.random() - 0.5) * intensity;
+            element.style.transform = `translate(${x}rem, ${y}rem)`;
+        }
+        requestAnimationFrame(animate);
+    }
+    requestAnimationFrame(animate);
+</script>

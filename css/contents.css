@@ -76,12 +76,14 @@
 
 /* CARD */
 .card {
+  animation: spawn 0.8s;
   .title-card {
     text-align: center;
     line-height: 2rem;
   }
   img {
     height: auto;
+    
   }
   flex: 1 1 10rem;
   max-width: 30rem;
@@ -107,6 +109,7 @@
         width: 100px;
         margin: 2px;
         transition: 0.3s;
+        animation: spawn 0.5s ;
         &:hover {
           transform: scale(1.06) translateY(-0.5rem);
         }
@@ -137,42 +140,19 @@
 .hello {
   color : white;
   text-decoration: none;
-  transition: 0.3s;
-  animation:nothingiswatching 1s infinite ;
+  transition: 0.3s text-shadow;
   &:hover {
-    text-shadow: 0 0 10px rgba(255, 255, 255, 1);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 1);
   }
 }
 
-@keyframes nothingiswatching {
-  0% {
-    transform: translate(0.21rem,0.14rem);
+@keyframes spawn {
+  from {
+    transform: scale(0.8);
+    opacity: 50%;
   }
-  10% {
-    transform: translate(-0.11rem,-0.13rem);
-  }
-  20% {
-    transform: translate(-0.15rem,0.12rem);
-  }
-  30% {
-    transform: translate(0.12rem,-0.13rem);
-  }
-  40% {
-    transform: translate(-0.2rem,-0.08rem);
-  }
-  50% {
-    transform: translate(0.21rem,0.14rem);
-  }
-  60% {
-    transform: translate(-0.11rem,-0.13rem);
-  }
-  70% {
-    transform: translate(-0.15rem,0.12rem);
-  }
-  80% {
-    transform: translate(0.12rem,-0.13rem);
-  }
-  90% {
-    transform: translate(-0.2rem,-0.08rem);
+  to {
+    transform: scale(1);
+    opacity: 100%;
   }
 }
