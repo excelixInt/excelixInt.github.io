@@ -96,15 +96,3 @@
     </div>
 </body>
 </html>
-<script>
-    const element = document.getElementById("null");
-    const intensity = 0.3; 
-    function animate() {
-        const x = (Math.random() - 0.5) * 2 * intensity;
-        const y = (Math.random() - 0.5) * 2 * intensity;
-        element.style.transform = `translate(${x}rem, ${y}rem)`;
-        requestAnimationFrame(animate);
-    }
-    requestAnimationFrame(animate);
-
-</script>
