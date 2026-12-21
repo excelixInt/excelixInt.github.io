@@ -104,7 +104,8 @@
       flex-wrap: wrap;
       gap:0.3rem;
       .badge {
-        width: 8rem;
+        width: 100px;
+        margin: 2px;
         transition: 0.3s;
         &:hover {
           transform: scale(1.06) translateY(-0.5rem);
