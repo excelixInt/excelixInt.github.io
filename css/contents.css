@@ -60,7 +60,7 @@
     border: 1px solid white;
     img {
       overflow: hidden;
-      width: 10rem;
+      width: auto;
       height: 10rem;
       object-fit: cover;
     }
