@@ -136,6 +136,10 @@
   font-weight: bold;
   resize: none;
   outline: none;
+  &::selection {
+    background-color: #0000ff;
+    color: #000000;
+  }
 }
 
 #dialogue-section {
