@@ -9,7 +9,7 @@
     border:1px solid #0000ff
   }
   .hero-text {
-    font-size: 2.5rem;
+    font-size: 2rem;
     span {
       color: blue;
       background: rgba(0, 0, 0, 0.286);
@@ -128,13 +128,14 @@
   width: 100%;
   min-width: 0;
   padding: 1rem;
-  border-radius: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0;
   background: rgba(0, 0, 0, 0.15);
-  color: #fff;
+  color: #00f;
+  border: 2px solid rgba(0, 0, 255, 0.5);
   font-family: "Courier New", monospace;
   font-weight: bold;
   resize: none;
+  outline: none;
 }
 
 #dialogue-section {
