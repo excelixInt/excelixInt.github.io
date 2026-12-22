@@ -62,9 +62,6 @@
                     </div>
                 </div>
             </div>
-            <div class="section hello-section">
-                <a href="" class="hello">Here I am.</a>
-            </div>
             <!-- 
                 <div class="section gallery">
                     <h2 class="section-title">Gallery</h2>
@@ -92,19 +89,33 @@
                     </div>
                 </div>
             </div>
+            <div class="section" id="dialogue-section"></div>
         </div>
     </div>
 </body>
 </html>
 <script>
-    const elements = document.getElementsByClassName("hello-section");
-    const intensity = 0.5;
+    const DialogueElementFrame = document.getElementById("dialogue-section");
+    const DialogueElementText = document.createElement("a");
+    DialogueElementText.classList.add("dialogue")
+    DialogueElementFrame.appendChild(DialogueElementText)
+
+    const intensity = 0.4;
+    const dialogues = [
+        "Here I am.","False","Do not be afraid.",
+        "Exception.","I see you.","Greetings.",
+        "Can you see me?","Hello.","Refresh.",
+        "Nothing","Disgusting.","Leave.",
+        "Futile.","Void.","Your prayers mean nothing.",
+        "Good luck.","Unsalvageable.","Get out."
+    ];
+
+    DialogueElementText.textContent = dialogues[Math.floor(Math.random() * dialogues.length)]
+
     function animate() {
-        for (const element of elements) {
-            const x = (Math.random() - 0.5) * intensity;
-            const y = (Math.random() - 0.5) * intensity;
-            element.style.transform = `translate(${x}rem, ${y}rem)`;
-        }
+        const x = (Math.random() - 0.5) * intensity;
+        const y = (Math.random() - 0.5) * intensity;
+        DialogueElementFrame.style.transform = `translate(${x}rem, ${y}rem)`;
         requestAnimationFrame(animate);
     }
     requestAnimationFrame(animate);

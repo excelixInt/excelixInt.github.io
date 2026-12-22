@@ -137,7 +137,11 @@
   resize: none;
 }
 
-.hello {
+#dialogue-section {
+  padding-top: 50px;
+  text-align: center;
+}
+.dialogue {
   color : white;
   text-decoration: none;
   transition: 0.3s text-shadow;
